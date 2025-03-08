@@ -4,7 +4,6 @@ A DIGGS instance is a structured XML document that follows the DIGGS schema. The
 A DIGGS instance consists of a hierarchical set of major objects, each representing different aspects of a geotechnical project:
 
 documentInformation (Required) – Defines metadata like creation date, author, and version tracking​.
-
 project – Represents the investigation or construction activity under which data is collected.
 
 program – Organizes multiple projects under a broader initiative.
