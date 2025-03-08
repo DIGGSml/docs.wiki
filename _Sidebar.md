@@ -1,2 +1,2 @@
 # Getting Started
-- [Welcome] (home)
+- [Welcome](home)
