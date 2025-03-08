@@ -1,1 +1,1 @@
-# What is GML and how is it used in DIGGS?
+# What is GML and How is it Used in DIGGS?
