@@ -5,7 +5,7 @@ As with all XML instances, a DIGGS instance must have, as the first line, an XML
 
 Within the <Diggs> root element are nested top-level elements (DIGGS properties) that each represent different aspects of a geotechnical project; for DIGGS we refer to these top level properties as ***object classes***. They are, in sequence order:
 
-1. documentInformation (Required) – Defines metadata like creation date, author, and version tracking​ for this specific DIGGS instance.
+1. **documentInformation** (Required) – Defines metadata like creation date, author, and version tracking​ for this specific DIGGS instance.
 2. **project** – Represents a business activity that encompasses an investigation or construction activity where observations are made and/or data are collected. Projects may include ground investigations, project design and specification, constructions or simply an collection of data that may be part of a research project.
 
 3. **program** – Organizes multiple projects under a broader initiative.
