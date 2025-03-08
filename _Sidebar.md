@@ -3,7 +3,7 @@
 <details>
   <summary><h1>Getting Started</h1></summary>
 -->
-# [Getting Started](Wnat-is-DIGGS)
+# [Getting Started](Wnat-is-DIGGS?)
 - [What is DIGGS?](home)
 - [Beginners Guide to XML](home)
 - [DIGGS and GML](home)
