@@ -1,3 +1,3 @@
 # Getting Started
-- [Welcome](home)
+- [Welcome](Welcome)
 - [What is a DIGGS Instance?](DIGGS-Instances)
