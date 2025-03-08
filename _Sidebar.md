@@ -6,6 +6,6 @@
 - [What is DIGGS?](home)
 - [Beginners Guide to XML](home)
 - [DIGGS and GML](home)
-- [What is a DIGGS Instance?](DIGGS-Instances)
+- [What is a DIGGS Instance?](https://github.com/DIGGSml/docs/wiki/DIGGS-Instances)
 
 </details>
