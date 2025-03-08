@@ -1,4 +1,9 @@
-<h1 align="center">Documentation and Useful Resources<br/>for using the DIGGS schema</h1>
+<table>
+<tr>
+<td><img src= "https://diggsml.org/def/img/diggs-logo.png" width="150px" alt="[LOGO]"/></td>
+<td><h1 align="center">Documentation and Useful Resources<br/>for using the DIGGS schema</h1></td>
+</tr>
+</table>
 
 <h2>Full Schema Documentation</h2>
         <table>
