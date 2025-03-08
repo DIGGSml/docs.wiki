@@ -1,26 +1,21 @@
 # What is a DIGGS Instance?
 A DIGGS instance is a structured XML document that follows the DIGGS schema. The instance is what stores the geotechnical data (as ASCII text) and typically is a computer file (with a .diggs or .xml extension). However, DIGGS instances can also be stored in database fields and  data transfer using a DIGGS instance can be accomplished on the fly entirely in software without producing a file
 # What Goes Into a DIGGS Instance?
-A DIGGS instance consists of a hierarchical set of major objects, each representing different aspects of a geotechnical project:
+As with all XML instances, a DIGGS instance must have, as the first line, an XML declaration <?xml version="1.0" ?> followed by a root element - in this case <DIGGS> - with attributes that hold necessary namespaces and schema references to ensure compliance with the DIGGS format​.
 
-1. documentInformation (Required) – Defines metadata like creation date, author, and version tracking​.
+Within the <Diggs> root element are nested top-level elements (DIGGS properties) that each represent different aspects of a geotechnical project; for DIGGS we refer to these top level properties as ***object classes***. They are, in sequence order:
 
-2. **project** – Represents the investigation or construction activity under which data is collected.
+1. documentInformation (Required) – Defines metadata like creation date, author, and version tracking​ for this specific DIGGS instance.
+2. **project** – Represents a business activity that encompasses an investigation or construction activity where observations are made and/or data are collected. Projects may include ground investigations, project design and specification, constructions or simply an collection of data that may be part of a research project.
 
 3. **program** – Organizes multiple projects under a broader initiative.
-
-4. **samplingFeature** – Represents locations or objects from which geotechnical data is collected (e.g., boreholes, CPT soundings).
-
-samplingActivity** – Records actions taken to obtain samples, such as drilling or coring.
-
-sample** – Captures data on collected physical samples of soil, rock, or fluid.
-
-observation** – Stores subjective or categorical geotechnical observations (e.g., color, soil classification).
-
-measurement** – Contains numerical test results or monitoring data (e.g., SPT, CPT, Atterberg Limits).
-
-constructionActivity** – Logs construction-related activities like foundation installation or grouting.
-group** – Allows grouping of related objects for easier data organization​.
+4. **samplingFeature** – Represents locations or objects from which geotechnical data are collected (e.g., boreholes, CPT soundings).
+5. **samplingActivity** – Records actions taken to obtain samples, such as drilling or coring.
+6. **sample** – Captures data on collected physical samples of soil, rock, or fluid.
+7. **observation** – Stores subjective or categorical geotechnical observations (e.g., color, soil classification).
+8. **measurement** – Contains numerical test results or monitoring data (e.g., SPT, CPT, Atterberg Limits).
+9. **constructionActivity** – Logs construction-related activities like foundation installation or grouting.
+10. **group** – Allows grouping of related objects for easier data organization​.
 
 A DIGGS XML file follows a defined structure and must include a root element <Diggs> with necessary namespaces and schema references to ensure compliance with the DIGGS format​.
 
