@@ -1,1 +1,2 @@
-# Welcome (home)
+# Getting Started
+- [Welcome] (home)
