@@ -20,35 +20,35 @@
        <table>
         <tr>
             <td valign="top"><img src="https://apache.org/icons/layout.gif" alt="[TXT]"></td>
-            <td><a href="./DIGGSOverview.pdf">DIGGS Overview</a> (pdf)
+            <td><a href="https://diggsml.org/](https://diggsml.org/docs/)DIGGSOverview.pdf">DIGGS Overview</a> (pdf)
         </tr>
     </table>
 
-    <h2>Reports on Schema Extensions</h2>
+<h2>Reports on Schema Extensions</h2>
     <table>
     <tr>
          <td valign="top"><img src="https://apache.org/icons/layout.gif" alt="[TXT]"></td>
-         <td><a href="./DIGGS_Geophysics_Phase_1_Final_Report.pdf">Proposed DIGGS Geophysics Extensions for Processed Data (Phase 1)</a> (pdf)
+         <td><a href="https://diggsml.org/docs/DIGGS_Geophysics_Phase_1_Final_Report.pdf">Proposed DIGGS Geophysics Extensions for Processed Data (Phase 1)</a> (pdf)
      </tr>
      <tr>
          <td valign="top"><img src="https://apache.org/icons/layout.gif" alt="[TXT]"></td>
-         <td><a href="./DIGGS_Geophysics_Phase_2_Report.pdf">Proposed DIGGS Geophysics Extensions for Field Survey Data (Phase 2)</a> (pdf)
+         <td><a href="https://diggsml.org/docs/DIGGS_Geophysics_Phase_2_Report.pdf">Proposed DIGGS Geophysics Extensions for Field Survey Data (Phase 2)</a> (pdf)
      </tr>
      <tr>
          <td valign="top"><img src="https://apache.org/icons/layout.gif" alt="[TXT]"></td>
-         <td><a href="./Pilev1Beta.pdf">Proposed DIGGS Extensions for Driven Piles (Beta)</a> (pdf)
+         <td><a href="https://diggsml.org/docs/Pilev1Beta.pdf">Proposed DIGGS Extensions for Driven Piles (Beta)</a> (pdf)
      </tr>
     </table>
     
-    <h2>Other Resources</h2>
+<h2>Other Resources</h2>
     <table>
      <tr>
         <td valign="top"><img src="https://apache.org/icons/text.gif" alt="[TXT]"></td>
-        <td><a href="./procedures.html">Supported Test Procedures</a>
+        <td><a href="https://diggsml.org/docs/procedures.html">Supported Test Procedures</a>
      </tr>
      <tr>
         <td valign="top"><img src="https://apache.org/icons/text.gif" alt="[TXT]"></td>
-        <td><a href="./dictionaries.html">DIGGS Code Lists and Measurement Property Dictionaries</a>
+        <td><a href="https://diggsml.org/docs/dictionaries.html">DIGGS Code Lists and Measurement Property Dictionaries</a>
      </tr>
     </table>
 
