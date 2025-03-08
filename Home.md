@@ -1,1 +1,54 @@
 <h1 align="center">Documentation and Useful Resources<br/>for using the DIGGS schema</h1>
+
+<h2>Full Schema Documentation</h2>
+        <table>
+            <tr>
+                <td><img src="https://apache.org/icons/layout.gif" alt="[TXT]"></td>
+                <td><a href="https://diggsml.org/docs/latest">Latest</a> (unstable build) <i>Note: this documentation may be behind the latest schema commits</i></td>
+            </tr>
+            <tr>
+                <td><img src="https://apache.org/icons/layout.gif" alt="[TXT]"></td>
+                <td><a href="https://diggsml.org/docs/2.6">Version 2.6</a></td>
+            </tr>
+            <tr>
+                <td><img src="https://apache.org/icons/layout.gif" alt="[TXT]"></td>
+                <td><a href="https://diggsml.org/docs/2.5.a">Version 2.5.a</a></td>
+            </tr>
+       </table>
+
+<h2>Guidance Documents</h2>
+       <table>
+        <tr>
+            <td valign="top"><img src="https://apache.org/icons/layout.gif" alt="[TXT]"></td>
+            <td><a href="./DIGGSOverview.pdf">DIGGS Overview</a> (pdf)
+        </tr>
+    </table>
+
+    <h2>Reports on Schema Extensions</h2>
+    <table>
+    <tr>
+         <td valign="top"><img src="https://apache.org/icons/layout.gif" alt="[TXT]"></td>
+         <td><a href="./DIGGS_Geophysics_Phase_1_Final_Report.pdf">Proposed DIGGS Geophysics Extensions for Processed Data (Phase 1)</a> (pdf)
+     </tr>
+     <tr>
+         <td valign="top"><img src="https://apache.org/icons/layout.gif" alt="[TXT]"></td>
+         <td><a href="./DIGGS_Geophysics_Phase_2_Report.pdf">Proposed DIGGS Geophysics Extensions for Field Survey Data (Phase 2)</a> (pdf)
+     </tr>
+     <tr>
+         <td valign="top"><img src="https://apache.org/icons/layout.gif" alt="[TXT]"></td>
+         <td><a href="./Pilev1Beta.pdf">Proposed DIGGS Extensions for Driven Piles (Beta)</a> (pdf)
+     </tr>
+    </table>
+    
+    <h2>Other Resources</h2>
+    <table>
+     <tr>
+        <td valign="top"><img src="https://apache.org/icons/text.gif" alt="[TXT]"></td>
+        <td><a href="./procedures.html">Supported Test Procedures</a>
+     </tr>
+     <tr>
+        <td valign="top"><img src="https://apache.org/icons/text.gif" alt="[TXT]"></td>
+        <td><a href="./dictionaries.html">DIGGS Code Lists and Measurement Property Dictionaries</a>
+     </tr>
+    </table>
+
