@@ -20,7 +20,7 @@
        <table>
         <tr>
             <td valign="top"><img src="https://apache.org/icons/layout.gif" alt="[TXT]"></td>
-            <td><a href="https://diggsml.org/DIGGSOverview.pdf">DIGGS Overview</a> (pdf)
+            <td><a href="https://diggsml.org/docs/DIGGSOverview.pdf">DIGGS Overview</a> (pdf)
         </tr>
     </table>
 
