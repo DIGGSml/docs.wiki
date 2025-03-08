@@ -5,6 +5,7 @@
 </tr>
 </table>
 
+This page contains links and wiki articles that document the DIGGS schema and to provide guidance for developers.
 <h2>Full Schema Documentation</h2>
         <table>
             <tr>
@@ -29,7 +30,7 @@
         </tr>
     </table>
 
-<h2>Reports on Schema Extensions</h2>
+<h2>Special Project Reports on Schema Extensions</h2>
     <table>
     <tr>
          <td valign="top"><img src="https://apache.org/icons/layout.gif" alt="[TXT]"></td>
