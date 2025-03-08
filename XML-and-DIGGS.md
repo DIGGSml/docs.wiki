@@ -1,1 +1,1 @@
-# A Beginners Guide to XML
+# DIGGS is an XML Schema
