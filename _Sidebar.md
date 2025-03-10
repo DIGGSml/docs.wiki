@@ -15,7 +15,7 @@
 - [Major DIGGS Objects and their Relationships](Major-DIGGS-Objects-and-Their-Relationships)
 
 # [Best Practices](Identifiers-in-DIGGS)
-- Using Names and Identifiers in DIGGS(Identifiers-in-DIGGS)
+- [Using Names and Identifiers in DIGGS](Identifiers-in-DIGGS)
 - [Defining and Specifying Coordinate Reference Systems](Coordinate-Reference-Systems)
 - [CodeTypes, CodeSpaces, and Code List Dictionaries](CodeTypes-and-Code-Lists)
 - [Encoding Soil and Rock Descriptions in DIGGS](Soil-and-Rock-Descriptions)
