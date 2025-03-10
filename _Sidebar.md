@@ -10,3 +10,5 @@
 - [What is a DIGGS Instance?](https://github.com/DIGGSml/docs/wiki/DIGGS-Instances)
 
 <!--</details>-->
+
+# [Developer Guide](Major-DIGGS-Objects-and-Their-Relationships)
