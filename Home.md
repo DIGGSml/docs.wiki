@@ -11,7 +11,7 @@ This page contains links and wiki articles that document the DIGGS schema and th
 Check out the [GettingStarted](Wnat-is-DIGGS%3F) section of our wiki to learn what DIGGS is and some basics.
 
 # Developing with DIGGS?
-Check out the [Developer Guide](Developer-Guide) and [Best Practices](Best-Practices) sections of our wiki
+Check out the [Developer Guide](Major-DIGGS-Objects-and-Their-Relationships) and [Best Practices](Best-Practices) sections of our wiki
 
 <h2>Full Schema Documentation</h2>
         <table>
