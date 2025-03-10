@@ -8,7 +8,7 @@
 This page contains links and wiki articles that document the DIGGS schema and that provide guidance for developers.
 
 # New to DIGGS?
-Check out the [GettingStarted](Wnat-is-DIGGS%3F) section of our wiki to learn what DIGGS is and some basics.
+Check out the [GettingStarted](Wnat-is-DIGGS%3F) section of our wiki to learn some DIGGS basics
 
 # Developing with DIGGS?
 Check out the [Developer Guide](Major-DIGGS-Objects-and-Their-Relationships) and [Best Practices](Best-Practices) sections of our wiki
