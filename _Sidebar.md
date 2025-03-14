@@ -33,8 +33,8 @@
 - [Recording SPT, CPT, and Atterberg Limit Test Results in DIGGS]()
 - [Water Level Monitoring in an Installed Piezometer]()
 
-## [Best Practices]()
-- [Using Names and Identifiers in DIGGS](Identifiers-in-DIGGS)
-- [Defining and Specifying Coordinate Reference Systems](Coordinate-Reference-Systems)
-- [CodeTypes, CodeSpaces, and Code List Dictionaries](CodeTypes-and-Code-Lists)
-- [Encoding Soil and Rock Descriptions in DIGGS](Soil-and-Rock-Descriptions)
+## Guidance and Other Resources]()
+- [Using Names and Identifiers in DIGGS]()
+- [Defining and Specifying Coordinate Reference Systems]()
+- [CodeTypes, CodeSpaces, and DIGGS Dictionaries](CodeTypes-and-Code-Lists)
+- [Encoding Soil and Rock Descriptions in DIGGS]()
