@@ -13,14 +13,15 @@
 
 <!--</details>-->
 
-# For Developers
+<h1 align="center">For Developers</h1>
+
 ## [Full Schema Documentation](Full-Schema-Documentation)
 - [Latest Development Build](https://diggsml.org/docs/latest) (unstable)
 - [Version 2.6](https://diggsml.org/docs/2.6)
 - [Version 2.5.a](https://diggsml.org/docs/2.5.a)
 
 
-#Developer Guide
+## Developer Guide
 - Major DIGGS Objects and their Relationships](Major-DIGGS-Objects-and-Their-Relationships
 - Abstract Types and Object Inheritance
 - Substitution Groups
