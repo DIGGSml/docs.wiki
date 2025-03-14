@@ -7,18 +7,18 @@
 
 This page contains links and wiki articles that document the DIGGS schema and that provide guidance for developers.
 
-# New to DIGGS?
+## New to DIGGS?
 Check out the Getting Started section.
 
-# Developing with DIGGS?
+## Developing with DIGGS?
 Check out the sections under For Developers
 
-# Need to validate a DIGGS file?
+## Need to validate a DIGGS file?
 - **Online Validators**
   - [Validation Express](https://www.dx-plorer.com/)
   - [Geosetta's DIGGS Tools](https://geosetta.org/web_map/map/DIGGS_Tools)
 - **For Local Validation**
   - [pyDIGGS](https://github.com/xinp-hub/pydiggs?tab=readme-ov-file) (Python package)
 
-# Special Project Reports
+## Special Project Reports
 - [Reports on Schema Extensions](Schema-Extensions)
