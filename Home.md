@@ -18,7 +18,8 @@ Check out the sections under For Developers
 - [Validation Express](https://www.dx-plorer.com/)
 - [Geosetta's DIGGS Tools](https://geosetta.org/web_map/map/DIGGS_Tools)
 
-## pyDIGGS Validator(https://github.com/xinp-hub/pydiggs?tab=readme-ov-file) (Python Package for Local Validation)
+## pyDIGGS 
+[Python Package for Local Validation](https://github.com/xinp-hub/pydiggs?tab=readme-ov-file) ()
 
 # Special Project Reports
 - [Reports on Schema Extensions](Schema-Extensions)
