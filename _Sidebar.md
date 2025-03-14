@@ -16,14 +16,14 @@
 ## [Developer Guide](Major-DIGGS-Objects-and-Their-Relationships)
 - [Major DIGGS Objects and their Relationships](Major-DIGGS-Objects-and-Their-Relationships)
 
-<h2>[Full Schema Documentation]()</h2>
+## [Full Schema Documentation]()
         <table>
             <tr>
                 <td><img src="https://apache.org/icons/layout.gif" alt="[TXT]"></td>
                 <td><a href="https://diggsml.org/docs/latest" target="_blank">Latest</a> (unstable build) <i>Note: this documentation may be behind the latest schema commits</i></td>
             </tr>
             <tr>
-                <td><img src="https://apache.org/icons/layout.gif" width="10px"alt="[TXT]"></td>
+                <td><img src="https://apache.org/icons/layout.gif" alt="[TXT]"></td>
                 <td><a href="https://diggsml.org/docs/2.6" target="_blank">Version 2.6</a></td>
             </tr>
             <tr>
