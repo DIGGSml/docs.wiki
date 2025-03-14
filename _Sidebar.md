@@ -42,3 +42,5 @@
 - List of Supported Units of Measure Symbols
 
 <h1 align="center">Reports</h1>
+
+- [Schema Extensions](Schema-Extensions)
