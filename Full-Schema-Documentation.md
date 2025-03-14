@@ -1,4 +1,6 @@
-The normative schema documentation; contains full descriptions of all objects, properties, and types contained in the DIGGS schema
+# Schema Documentation
+The normative schema documentation; contains full descriptions of all objects, properties, and types contained in the DIGGS schema.<br/><br/>
+See the [Developer Overview](Schema-Documentation) for an explanation of the schema documentation.
         <table>
             <tr>
                 <td><img src="https://apache.org/icons/layout.gif" alt="[TXT]"></td>
