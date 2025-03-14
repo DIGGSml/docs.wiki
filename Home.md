@@ -53,15 +53,3 @@ Check out the [Developer Guide](Major-DIGGS-Objects-and-Their-Relationships) and
      </tr>
     </table>
     
-<h2>Other Resources</h2>
-    <table>
-     <tr>
-        <td valign="top"><img src="https://apache.org/icons/text.gif" alt="[TXT]"></td>
-        <td><a href="https://diggsml.org/docs/procedures.html">Supported Test Procedures</a>
-     </tr>
-     <tr>
-        <td valign="top"><img src="https://apache.org/icons/text.gif" alt="[TXT]"></td>
-        <td><a href="https://diggsml.org/docs/dictionaries.html">DIGGS Code Lists and Measurement Property Dictionaries</a>
-     </tr>
-    </table>
-
