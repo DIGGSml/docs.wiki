@@ -37,8 +37,8 @@
 ## Guidance and Other Resources
 - Coordinate Reference Systems
 - [CodeTypes, CodeSpaces, and DIGGS Dictionaries](CodeTypes-and-Code-Lists)
-- [Supported Test Procedures and Properties](https://diggsml.org/docs/procedures.html)
-- [DIGGS Code Lists and Property Dictionaries](https://diggsml.org/docs/dictionaries.html)
+- [Supported Test Procedures](https://diggsml.org/docs/procedures.html)
+- [DIGGS Code List Dictionaries](https://diggsml.org/docs/dictionaries.html)
 - Supported Units of Measure Symbols
 
 <h1 align="center">Reports</h1>
