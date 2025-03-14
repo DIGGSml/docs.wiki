@@ -1,4 +1,6 @@
-# [Documentation Wiki](home)
+<h1 align="center">Table of Contents
+
+-[Home](home)
 <!--
 <details>
   <summary><h1>Getting Started</h1></summary>
