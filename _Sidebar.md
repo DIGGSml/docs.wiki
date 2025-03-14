@@ -35,7 +35,7 @@
 - Water Level Monitoring in an Installed Piezometer
 
 ## Guidance and Other Resources
-- Defining and Specifying Coordinate Reference Systems
+- Coordinate Reference Systems
 - [CodeTypes, CodeSpaces, and DIGGS Dictionaries](CodeTypes-and-Code-Lists)
 - [Supported Test Procedures and Properties](https://diggsml.org/docs/procedures.html)
 - [DIGGS Code Lists and Property Dictionaries](https://diggsml.org/docs/dictionaries.html)
