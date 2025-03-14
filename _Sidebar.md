@@ -32,7 +32,7 @@
 - Recording SPT, CPT, and Atterberg Limit Test Results in DIGGS
 - Water Level Monitoring in an Installed Piezometer
 
-## Guidance and Other Resources]()
+## Guidance and Other Resources
 - Defining and Specifying Coordinate Reference Systems
 - [CodeTypes, CodeSpaces, and DIGGS Dictionaries](CodeTypes-and-Code-Lists)
 - [List of Supported Test Procedures and Observed Properties[(https://diggsml.org/docs/procedures.html)
