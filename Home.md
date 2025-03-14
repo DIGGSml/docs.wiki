@@ -8,48 +8,10 @@
 This page contains links and wiki articles that document the DIGGS schema and that provide guidance for developers.
 
 # New to DIGGS?
-Check out the [GettingStarted](Wnat-is-DIGGS%3F) section of our wiki to learn some DIGGS basics
-
+Check out the Getting Started section.
 # Developing with DIGGS?
-Check out the [Developer Guide](Major-DIGGS-Objects-and-Their-Relationships) and [Best Practices](Best-Practices) sections of our wiki
+Check out the For Developers section.
 
-<h2>Guidance Documents</h2>
-       <table>
-        <tr>
-            <td valign="top"><img src="https://apache.org/icons/layout.gif" alt="[TXT]"></td>
-            <td><a href="https://diggsml.org/docs/DIGGSOverview.pdf">DIGGS Overview</a> (pdf)
-        </tr>
-    </table>
+# Need to validate a DIGGS file?
 
-<h2>Special Project Reports on Schema Extensions</h2>
-<h3>Grouting Extensions</h3>
-    <table>
-    <tr>
-         <td valign="top"><img src="https://apache.org/icons/layout.gif" alt="[TXT]"></td>
-         <td><a href="https://diggsml.org/docs/Rock_Grouting.pdf">Rock Grouting Extensions to DIGGS</a> (pdf)
-     </tr>
-    <tr>
-         <td valign="top"><img src="https://apache.org/icons/layout.gif" alt="[TXT]"></td>
-         <td><a href="https://diggsml.org/docs/Jet Grouting and Deep Mixing Extensions to DIGGS.pdf">Jet Grouting and Deep Mixing Extensions to DIGGS</a> (pdf)
-     </tr>
-</table>
-
-<h3>Geophysics Extensions</h3>
-    <table>
-    <tr>
-         <td valign="top"><img src="https://apache.org/icons/layout.gif" alt="[TXT]"></td>
-         <td><a href="https://diggsml.org/docs/DIGGS_Geophysics_Phase_1_Final_Report.pdf">Proposed DIGGS Geophysics Extensions for Processed Data (Phase 1)</a> (pdf)
-     </tr>
-     <tr>
-         <td valign="top"><img src="https://apache.org/icons/layout.gif" alt="[TXT]"></td>
-         <td><a href="https://diggsml.org/docs/DIGGS_Geophysics_Phase_2_Report.pdf">Proposed DIGGS Geophysics Extensions for Field Survey Data (Phase 2)</a> (pdf)
-     </tr>
-</table>
-<h3>Deep Foundation Extensions</h3>
-<table>
-     <tr>
-         <td valign="top"><img src="https://apache.org/icons/layout.gif" alt="[TXT]"></td>
-         <td><a href="https://diggsml.org/docs/Pilev1Beta.pdf">Proposed DIGGS Extensions for Driven Piles (Beta)</a> (pdf)
-     </tr>
-    </table>
-    
+# Special Project Reports<
