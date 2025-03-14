@@ -1,2 +1,2 @@
-###[Schematron Spreadsheet](https://docs.google.com/spreadsheets/d/1qGPapQf673u-REtkadHVOuQRmwuqQpROEG9YeifMG-c/edit?usp=sharing)
-###[DIGGS CodeTypes](https://docs.google.com/spreadsheets/d/1HuUfBIFrhzgvhyX68zONQ-d8ExjM5Aop/edit?usp=sharing&ouid=114776947405466202752&rtpof=true&sd=true)
+### [Schematron Spreadsheet](https://docs.google.com/spreadsheets/d/1qGPapQf673u-REtkadHVOuQRmwuqQpROEG9YeifMG-c/edit?usp=sharing)
+### [DIGGS CodeTypes](https://docs.google.com/spreadsheets/d/1HuUfBIFrhzgvhyX68zONQ-d8ExjM5Aop/edit?usp=sharing&ouid=114776947405466202752&rtpof=true&sd=true)
