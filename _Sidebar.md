@@ -40,3 +40,5 @@
 - [List of Supported Test Procedures and Observed Properties[(https://diggsml.org/docs/procedures.html)
 - [Lists of DIGGS Code Lists and Measurement Property Dictionaries](https://diggsml.org/docs/dictionaries.html)
 - List of Supported Units of Measure Symbols
+
+<h1 align="center">Reports</h1>
