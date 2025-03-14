@@ -9,8 +9,9 @@ This page contains links and wiki articles that document the DIGGS schema and th
 
 # New to DIGGS?
 Check out the Getting Started section.
+
 # Developing with DIGGS?
-Check out the For Developers section.
+Check out the sections under For Developers
 
 # Need to validate a DIGGS file?
 
