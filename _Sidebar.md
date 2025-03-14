@@ -1,6 +1,6 @@
 <h1 align="center">Table of Contents
 
--[Home](home)
+-[Main Page](home)
 <!--
 <details>
   <summary><h1>Getting Started</h1></summary>
