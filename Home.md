@@ -14,4 +14,5 @@ Check out the For Developers section.
 
 # Need to validate a DIGGS file?
 
-# Special Project Reports<
+# Special Project Reports
+- [Reports on Schema Extensions](Reports)
