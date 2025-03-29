@@ -1,4 +1,4 @@
-# Standardizing DIGGS CodeType Properties and Code List Dictionaries: New Guidelines for 2025
+# CodeTypes, and Code List Dictionaries: Working With Controlled Vocabularies
 
 CodeType properties and code list dictionaries serve as foundational elements of DIGGS instances, critical to ensuring both flexibility and interoperability. Following the 2025 DIGGS Code Jam Challenge, feedback from participating vendors highlighted the need for more precise and consistent guidance on how these elements should be implemented and encoded.
 
