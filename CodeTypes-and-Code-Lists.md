@@ -1,8 +1,8 @@
-# CodeTypes, Code Lists and DIGGS Dictionaries
+# Standardizing DIGGS CodeType Properties and Code List Dictionaries: New Guidelines for 2025
 
 CodeType properties and code list dictionaries serve as foundational elements of DIGGS instances, critical to ensuring both flexibility and interoperability. Following the 2025 DIGGS Code Jam Challenge, feedback from participating vendors highlighted the need for more precise and consistent guidance on how these elements should be implemented and encoded.
 
-This article provides comprehensive background on the purpose and implementation of codeType properties and code list dictionaries, featuring practical examples and **[[NEW GUIDANCE](https://claude.ai/chat/c8c72266-5a7c-42b2-809a-2933da9ccc4f#guidance)](#guidance)** for properly referencing these dictionaries in your DIGGS instances.
+This article provides comprehensive background on the purpose and implementation of codeType properties and code list dictionaries, featuring practical examples and **[NEW GUIDANCE](#guidance)** for properly referencing these dictionaries in your DIGGS instances.
 
 While this guidance represents a departure from previous documentation and examples, it introduces significant benefits that will ensure that:
 
@@ -21,11 +21,11 @@ DIGGS codeType properties are XML string elements representing terms from contro
 
 Elements that use one of the following data types are DIGGS codeType properties. Click on a link below and then select an element of interest in the Used By section to view specific element documentation:
 
-1. **[gml:codeType](https://diggsml.org/docs/latest/gml3_2Profile_diggs_xsd_Complex_Type_gml_CodeType.html#CodeType)(https://diggsml.org/docs/latest/gml3_2Profile_diggs_xsd_Complex_Type_gml_CodeType.html#CodeType)** - string element with optional codeSpace attribute
-2. **[[gml:CodeWithAuthorityType](https://diggsml.org/docs/latest/gml3_2Profile_diggs_xsd_Complex_Type_gml_CodeWithAuthorityType.html#CodeWithAuthorityType)](https://diggsml.org/docs/latest/gml3_2Profile_diggs_xsd_Complex_Type_gml_CodeWithAuthorityType.html#CodeWithAuthorityType)** - restriction of gml:codeType with a mandatory codeSpace attribute
-3. **[[diggs:DescriptorCodeType](https://diggsml.org/docs/latest/Kernel_xsd_Complex_Type_diggs_DescriptorCodeType.html#DescriptorCodeType)](https://diggsml.org/docs/latest/Kernel_xsd_Complex_Type_diggs_DescriptorCodeType.html#DescriptorCodeType)** - extension of gml:codeType, adding a howDetermined attribute
-4. **[[diggs:SizeClassCodeType](https://diggsml.org/docs/latest/Kernel_xsd_Complex_Type_diggs_SizeClassCodeType.html#SizeClassCodeType)](https://diggsml.org/docs/latest/Kernel_xsd_Complex_Type_diggs_SizeClassCodeType.html#SizeClassCodeType)** - extension of gml:codeType, adding a sizeClass attribute
-5. **[[diggs:ConstituentCategoryCodeType](https://diggsml.org/docs/latest/Kernel_xsd_Complex_Type_diggs_ConstituentCategoryCodeType.html#ConstituentCategoryCodeType)](https://diggsml.org/docs/latest/Kernel_xsd_Complex_Type_diggs_ConstituentCategoryCodeType.html#ConstituentCategoryCodeType)** - extension of gml:codeType, adding howDetermined and category attributes
+1. **[gml:codeType](https://diggsml.org/docs/latest/gml3_2Profile_diggs_xsd_Complex_Type_gml_CodeType.html#CodeType)** - string element with optional codeSpace attribute
+2. **[gml:CodeWithAuthorityType](https://diggsml.org/docs/latest/gml3_2Profile_diggs_xsd_Complex_Type_gml_CodeWithAuthorityType.html#CodeWithAuthorityType)** - restriction of gml:codeType with a mandatory codeSpace attribute
+3. **[diggs:DescriptorCodeType](https://diggsml.org/docs/latest/Kernel_xsd_Complex_Type_diggs_DescriptorCodeType.html#DescriptorCodeType)** - extension of gml:codeType, adding a howDetermined attribute
+4. **[diggs:SizeClassCodeType](https://diggsml.org/docs/latest/Kernel_xsd_Complex_Type_diggs_SizeClassCodeType.html#SizeClassCodeType)** - extension of gml:codeType, adding a sizeClass attribute
+5. **[diggs:ConstituentCategoryCodeType](https://diggsml.org/docs/latest/Kernel_xsd_Complex_Type_diggs_ConstituentCategoryCodeType.html#ConstituentCategoryCodeType)** - extension of gml:codeType, adding howDetermined and category attributes
 
 ## Using codeSpace to Provide Context for a CodeType Property
 
@@ -82,7 +82,7 @@ When dictionaries are needed, the codeSpace attribute no longer simply names an 
 
 ## What is a DIGGS Dictionary?
 
-DIGGS dictionaries hold values and definitions for specific codeType properties, providing controlled vocabularies that ensure interoperability. These dictionaries allow for flexibility and future-proofing by enabling creation and modification without schema changes, while also supporting custom vocabularies for different practices and use cases. They are specialized GML dictionaries (XML files) following the [[gml:Dictionary](https://diggsml.org/docs/latest/gml3_2Profile_diggs_xsd_Element_gml_Dictionary.html#Dictionary)](https://diggsml.org/docs/latest/gml3_2Profile_diggs_xsd_Element_gml_Dictionary.html#Dictionary) schema specification. Each dictionary contains [[diggs:Definition](https://diggsml.org/docs/latest/Dictionary_diggs_xsd_Element_diggs_Definition.html#http___diggsml.org_schema-dev_Definition)](https://diggsml.org/docs/latest/Dictionary_diggs_xsd_Element_diggs_Definition.html#http___diggsml.org_schema-dev_Definition) objects (extensions of gml:Definition), with one or more synonymous codeType values associated with one Definition object.
+DIGGS dictionaries hold values and definitions for specific codeType properties, providing controlled vocabularies that ensure interoperability. These dictionaries allow for flexibility and future-proofing by enabling creation and modification without schema changes, while also supporting custom vocabularies for different practices and use cases. They are specialized GML dictionaries (XML files) following the [gml:Dictionary](https://diggsml.org/docs/latest/gml3_2Profile_diggs_xsd_Element_gml_Dictionary.html#Dictionary) schema specification. Each dictionary contains [diggs:Definition](https://diggsml.org/docs/latest/Dictionary_diggs_xsd_Element_diggs_Definition.html#http___diggsml.org_schema-dev_Definition) objects (extensions of gml:Definition), with one or more synonymous codeType values associated with one Definition object.
 
 Each diggs:Definition object has four mandatory properties critical for interoperability:
 
@@ -122,7 +122,7 @@ Below is an example of a diggs:Definition object that defines a Unified Soil Cla
 
 ### DIGGS Standard Dictionaries
 
-The DIGGS project develops and maintains a growing library of online DIGGS Standard dictionaries for critical and commonly used codeType properties. An index of these dictionaries, including links to view the dictionary codes and definitions, is available [[at this web page](https://diggsml.org/docs/dictionaries.html)](https://diggsml.org/docs/dictionaries.html).
+The DIGGS project develops and maintains a growing library of online DIGGS Standard dictionaries for critical and commonly used codeType properties. An index of these dictionaries, including links to view the dictionary codes and definitions, is available [at this web page](https://diggsml.org/docs/dictionaries.html).
 
 Most important among these are the measurement properties dictionaries that hold valid definitions for the propertyClass codeType property, which defines measurement parameters reported for tests, monitoring, and construction activities. These dictionaries are critical for DIGGS to function as an exchange standard. To ensure interoperability, the propertyClass codeType element **MUST** reference an appropriate DIGGS Standard measurement properties dictionary definition for an instance to be valid.
 
@@ -130,7 +130,7 @@ Most important among these are the measurement properties dictionaries that hold
 > 
 > To promote universal interoperability, codeType properties should reference definitions from DIGGS Standard dictionaries whenever possible. Custom dictionaries and definitions should only be created if appropriate definitions do not exist in the DIGGS Standard dictionaries.
 > 
-> The use of custom dictionaries should be carefully considered. To enhance universal interoperability, you may request that your custom dictionaries or definitions be added to the DIGGS Standard library by posting an issue to the [[DIGGSml Github def repository](https://github.com/DIGGSml/def/issues)](https://github.com/DIGGSml/def/issues).
+> The use of custom dictionaries should be carefully considered. To enhance universal interoperability, you may request that your custom dictionaries or definitions be added to the DIGGS Standard library by posting an issue to the [DIGGSml Github def repository](https://github.com/DIGGSml/def/issues).
 
 ## NEW GUIDANCE FOR ENCODING CODETYPE PROPERTIES {#guidance}
 
@@ -184,7 +184,7 @@ From the example discussed earlier, ABC Drilling can transmit their localized va
 
 **International Collaboration**
 
-Imagine you're working on a dam monitoring project with international partners. Your team in the US uses the term "Driller" while your German colleagues use "Bohrarbeiter" to describe the person who is operating the drill rig used for constructing boreholes. The [[DIGGS Standard Roles Dictionary](https://diggsml.org/def/codes/DIGGS/0.1/roles.xml)](https://diggsml.org/def/codes/DIGGS/0.1/roles.xml) has a definition with an id of "operator" that serves as the definition for both terms in this context. In your DIGGS instances, you may encode the role as follows:
+Imagine you're working on a dam monitoring project with international partners. Your team in the US uses the term "Driller" while your German colleagues use "Bohrarbeiter" to describe the person who is operating the drill rig used for constructing boreholes. The [DIGGS Standard Roles Dictionary](https://diggsml.org/def/codes/DIGGS/0.1/roles.xml) has a definition with an id of "operator" that serves as the definition for both terms in this context. In your DIGGS instances, you may encode the role as follows:
 
 ```xml
 <rolePerformed codeSpace="https://diggsml.org/def/codes/DIGGS/0.1/roles.xml#operator">Driller</rolePerformed>
@@ -217,7 +217,7 @@ While this change does impact backward compatibility, it's a necessary step towa
 We're constantly working to improve DIGGS, and your input is valuable. Here's how you can participate:
 
 - **GitHub**: Contribute to our repositories at [https://github.com/DIGGSml/](https://github.com/DIGGSml/)
-- **Monthly Meetings**: Join our monthly online discussions where we tackle issues like this one. Contact [[Allen Cadden](mailto:acadden@schnabel-eng.com)](mailto:acadden@schnabel-eng.com) or [[Ross Cutts](mailto:rcutts@schnabel-eng.com)](mailto:rcutts@schnabel-eng.com) to receive meeting invites.
+- **Monthly Meetings**: Join our monthly online discussions where we tackle issues like this one. Contact [Allen Cadden](mailto:acadden@schnabel-eng.com) or [Ross Cutts](mailto:rcutts@schnabel-eng.com) to receive meeting invites.
 - **Feedback**: Share your experiences implementing these changes
 
 Stay tuned for more updates as we continue to refine and enhance the DIGGS standard.
