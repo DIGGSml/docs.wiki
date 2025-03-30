@@ -24,7 +24,7 @@
 
 
 ## Developer Guide
-- Major DIGGS Objects and their Relationships](Major-DIGGS-Objects-and-Their-Relationships
+- Major DIGGS Objects and their Relationships
 - Abstract Types and Object Inheritance
 - Substitution Groups
 - Navigating the DIGGS Documentation
