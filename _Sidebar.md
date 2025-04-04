@@ -5,7 +5,7 @@
 <h1 align="center">Getting Started</h1>
 
 - What is DIGGS?
-!<--
+<!--
 - XML and DIGGS
 - DIGGS and GML
 -->
