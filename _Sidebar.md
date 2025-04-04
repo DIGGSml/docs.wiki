@@ -4,7 +4,7 @@
 
 <h1 align="center">Getting Started</h1>
 
-- What is DIGGS?
+- [What is DIGGS?](DIGGS-Intro0
 - [What is a DIGGS Instance?](https://github.com/DIGGSml/docs/wiki/DIGGS-Instances)
 <!--- XML and DIGGS
 - DIGGS and GML-->
