@@ -9,8 +9,11 @@
 
 ## New to DIGGS?
 Check out the Getting Started section in the Table of Contents --&gt;
-## Developing with DIGGS?
+## Are you a developer ordata manager?
 Check out the sections under For Developers in the Table of Contents --&gt;
+also 
+[Developing with DIGGS: A Starter Guide (PDF file)](https://diggsml.org/docs/DIGGSOverview.pdf)
+**Caution** Some guidance and examples in this document are out of date. Updates are on the way...
 
 ## Need to validate a DIGGS file?
 - **Online Validators**
