@@ -5,7 +5,11 @@
 </tr>
 </table>
 
+
+
 **NOTE:** This page is a work in progress. Check back frequently for updates.
+
+> **UPDATE**: [New Guidelines for DIGGS CodeType References](CodeTypes-and-Code-Lists#guidance)
 
 ## New to DIGGS?
 Check out the Getting Started section in the Table of Contents --&gt;
