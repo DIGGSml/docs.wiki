@@ -14,7 +14,7 @@ Check out the sections under For Developers in the Table of Contents --&gt;
 
 [Developing with DIGGS: A Starter Guide (PDF file)](https://diggsml.org/docs/DIGGSOverview.pdf)
 
-**CAUTION:** Some guidance and examples in this document are out of date. Updates are on the way...
+- **CAUTION:** Some guidance and examples in the above document are out of date. Updates are on the way...
 
 ## Need to validate a DIGGS file?
 - **Online Validators**
