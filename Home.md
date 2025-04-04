@@ -6,6 +6,7 @@
 </table>
 
 This page contains links and wiki articles that document the DIGGS schema and that provide guidance for developers.
+**NOTE:** This page is a work in progress. Check back frequently for updates.
 
 ## New to DIGGS?
 Check out the Getting Started section in the Table of Contents --&gt;
