@@ -1,17 +1,6 @@
 # CodeTypes, and Code List Dictionaries: Working With Controlled Vocabularies
 
-CodeType properties and code list dictionaries serve as foundational elements of DIGGS instances, critical to ensuring both flexibility and interoperability. Following the 2025 DIGGS Code Jam Challenge, feedback from participating vendors highlighted the need for more precise and consistent guidance on how these elements should be implemented and encoded.
-
-This article provides comprehensive background on the purpose and implementation of codeType properties and code list dictionaries, featuring practical examples and **[NEW GUIDANCE](#guidance)** for properly referencing these dictionaries in your DIGGS instances.
-
-While this guidance represents a departure from previous documentation and examples, it introduces significant benefits that will ensure that:
-
-- Your DIGGS instances will consistently pass code list validation
-- Interoperability between different systems is maintained
-- Sufficient flexibility exists to accommodate specialized terminology while reducing the need for custom dictionaries
-- Future extensions and modifications can be incorporated without breaking existing implementations
-
-By following these updated guidelines, you'll help establish a more robust foundation for geotechnical data exchange across the industry.
+CodeType properties and code list dictionaries serve as foundational elements of DIGGS instances, critical to ensuring both flexibility and interoperability. This article provides comprehensive background on the purpose and implementation of codeType properties and code list dictionaries, featuring practical examples and **[GUIDANCE](#guidance)** for properly referencing these dictionaries in your DIGGS instances.
 
 ## What Are CodeTypes?
 
@@ -26,6 +15,8 @@ Elements that use one of the following data types are DIGGS codeType properties.
 3. **[diggs:DescriptorCodeType](https://diggsml.org/docs/latest/Kernel_xsd_Complex_Type_diggs_DescriptorCodeType.html#DescriptorCodeType)** - extension of gml:codeType, adding a howDetermined attribute
 4. **[diggs:SizeClassCodeType](https://diggsml.org/docs/latest/Kernel_xsd_Complex_Type_diggs_SizeClassCodeType.html#SizeClassCodeType)** - extension of gml:codeType, adding a sizeClass attribute
 5. **[diggs:ConstituentCategoryCodeType](https://diggsml.org/docs/latest/Kernel_xsd_Complex_Type_diggs_ConstituentCategoryCodeType.html#ConstituentCategoryCodeType)** - extension of gml:codeType, adding howDetermined and category attributes
+
+You can also view a list of current codeType properties in spreadsheet form [here](https://docs.google.com/spreadsheets/d/1HuUfBIFrhzgvhyX68zONQ-d8ExjM5Aop/edit?usp=sharing&ouid=114776947405466202752&rtpof=true&sd=true)
 
 ## Using codeSpace to Provide Context for a CodeType Property
 
@@ -132,7 +123,7 @@ Most important among these are the measurement properties dictionaries that hold
 > 
 > The use of custom dictionaries should be carefully considered. To enhance universal interoperability, you may request that your custom dictionaries or definitions be added to the DIGGS Standard library by posting an issue to the [DIGGSml Github def repository](https://github.com/DIGGSml/def/issues).
 
-## NEW GUIDANCE FOR ENCODING CODETYPE PROPERTIES {#guidance}
+## GUIDANCE FOR ENCODING CODETYPE PROPERTIES {#guidance}
 
 Previous guidance on the use of DIGGS dictionaries with codeType properties was to have the codeSpace represent the URL of the dictionary file, and the value hold the gml:id of the appropriate diggs:Definition. For example, a Unified Soil classification (ASTM D2487) silty sand, the classificationCode codeType property would have been encoded as follows:
 
@@ -204,24 +195,4 @@ whereas your German colleagues would encode the role this way:
 3. **Reliable Validation**: Clear separation between the required definition and the code
 4. **Future-Proofing**: Better supports evolution of the standard while maintaining backward compatibility
 
-## What This Means for You
-
-- **Existing Files**: Older DIGGS files that do not reference dictionaries in accordance with this new guidance will need to be updated to pass code list validation
-- **Tools & Validators**: Updates are in progress for validators and code list reference generation tools.
-- **Documentation**: We are updating our documentation and example files to reflect this change
-
 While this change does impact backward compatibility, it's a necessary step toward a more robust and flexible standard that will serve the geotechnical community better in the long run.
-
-## Join the DIGGS Effort!
-
-We're constantly working to improve DIGGS, and your input is valuable. Here's how you can participate:
-
-- **GitHub**: Contribute to our repositories at [https://github.com/DIGGSml/](https://github.com/DIGGSml/)
-- **Monthly Meetings**: Join our monthly online discussions where we tackle issues like this one. Contact [Allen Cadden](mailto:acadden@schnabel-eng.com) or [Ross Cutts](mailto:rcutts@schnabel-eng.com) to receive meeting invites.
-- **Feedback**: Share your experiences implementing these changes
-
-Stay tuned for more updates as we continue to refine and enhance the DIGGS standard.
-
-Best regards,
-
-Your DIGGS Team
