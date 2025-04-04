@@ -18,9 +18,9 @@
 - [Version 2.6](https://diggsml.org/docs/2.6)
 - [Version 2.5.a](https://diggsml.org/docs/2.5.a)
 
-<!--
 ## Developer Guide
-- Major DIGGS Objects and their Relationships
+
+<!--- Major DIGGS Objects and their Relationships
 - Abstract Types and Object Inheritance
 - Substitution Groups
 - Navigating the DIGGS Documentation
@@ -30,14 +30,13 @@
 - Soil and Rock Descriptions
 - Borehole SPT and Rock Core Sampling
 - Recording SPT, CPT, and Atterberg Limit Test Results in DIGGS
-- Water Level Monitoring in an Installed Piezometer
--->
-## Guidance and Other Resources<!--
-- Coordinate Reference Systems-->
+- Water Level Monitoring in an Installed Piezometer-->
+
+<!-- - Coordinate Reference Systems-->
 - [CodeTypes and Code List Dictionaries](CodeTypes-and-Code-Lists)
 - [Supported Test Procedures](https://diggsml.org/docs/procedures.html)
-- [DIGGS Code List Dictionaries](https://diggsml.org/docs/dictionaries.html)<!--
-- Supported Units of Measure Symbols-->
+- [DIGGS Code List Dictionaries](https://diggsml.org/docs/dictionaries.html)
+<!--- Supported Units of Measure Symbols-->
 
 <h1 align="center">Reports</h1>
 
