@@ -1,7 +1,7 @@
 <table border="0">
 <tr>
 <td><img src= "https://diggsml.org/def/img/diggs-logo.png" width="150px" alt="[LOGO]"/></td>
-<td><h1 align="center">Documentation and Useful Resources<br/>for using the DIGGS schema</h1></td>
+<td><h1 align="center">DIGGS DOCUMENTATION AND RESOURCE PORTAL<br/>for using the DIGGS schema</h1></td>
 </tr>
 </table>
 
