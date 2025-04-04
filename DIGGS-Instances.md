@@ -1,6 +1,6 @@
 # What is a DIGGS Instance?
 A DIGGS instance is a structured XML document that follows the DIGGS schema. The instance is what stores the geotechnical data (as ASCII text) and typically is a computer file (with a .diggs or .xml extension). However, DIGGS instances can also be stored in database fields and  data transfer using a DIGGS instance can be accomplished on the fly entirely in software, without producing a file.
-# What Goes Into a DIGGS Instance?
+## What Goes Into a DIGGS Instance?
 As with all XML instances, a DIGGS instance must have, as the first line, an XML declaration \<?xml version="1.0" ?\> followed by a root element - in this case \<Diggs\> - with attributes that hold necessary namespaces and schema references to ensure compliance with the DIGGS format​.
 
 Within the <Diggs> root element are nested top-level elements (DIGGS properties) that each represent different aspects of a geotechnical project; for DIGGS we refer to these top level properties as ***object classes***. They are, in sequence order:
