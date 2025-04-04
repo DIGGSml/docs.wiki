@@ -1,6 +1,6 @@
 # CodeTypes, and Code List Dictionaries: Working With Controlled Vocabularies
 
-CodeType properties and code list dictionaries serve as foundational elements of DIGGS instances, critical to ensuring both flexibility and interoperability. This article provides comprehensive background on the purpose and implementation of codeType properties and code list dictionaries, featuring practical examples and **[GUIDANCE](#guidance)** for properly referencing these dictionaries in your DIGGS instances.
+CodeType properties and code list dictionaries serve as foundational elements of DIGGS instances, critical to ensuring both flexibility and interoperability. This article provides comprehensive background on the purpose and implementation of codeType properties and code list dictionaries, featuring practical examples and **[GUIDANCE](#GUIDANCE-FOR-ENCODING-CODETYPE-PROPERTIES)** for properly referencing these dictionaries in your DIGGS instances.
 
 ## What Are CodeTypes?
 
