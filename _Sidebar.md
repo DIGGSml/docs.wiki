@@ -1,19 +1,16 @@
 <h1 align="center">Table of Contents
 
 -[Main Page](home)
-<!--
-<details>
-  <summary><h1>Getting Started</h1></summary>
--->
 
 <h1 align="center">Getting Started</h1>
 
 - What is DIGGS?
+!<--
 - XML and DIGGS
 - DIGGS and GML
+-->
 - [What is a DIGGS Instance?](https://github.com/DIGGSml/docs/wiki/DIGGS-Instances)
-
-<!--</details>-->
+*(more on the way...)*
 
 <h1 align="center">For Developers</h1>
 
