@@ -123,7 +123,7 @@ Most important among these are the measurement properties dictionaries that hold
 > 
 > The use of custom dictionaries should be carefully considered. To enhance universal interoperability, you may request that your custom dictionaries or definitions be added to the DIGGS Standard library by posting an issue to the [DIGGSml Github def repository](https://github.com/DIGGSml/def/issues).
 
-## [GUIDANCE FOR ENCODING CODETYPE PROPERTIES]
+## GUIDANCE FOR ENCODING CODETYPE PROPERTIES
 
 Previous guidance on the use of DIGGS dictionaries with codeType properties was to have the codeSpace represent the URL of the dictionary file, and the value hold the gml:id of the appropriate diggs:Definition. For example, a Unified Soil classification (ASTM D2487) silty sand, the classificationCode codeType property would have been encoded as follows:
 
