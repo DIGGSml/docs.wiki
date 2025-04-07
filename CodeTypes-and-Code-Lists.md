@@ -91,7 +91,7 @@ Below is an example of a diggs:Definition object that defines a Unified Soil Cla
     <gml:name>Silty sand</gml:name>
     <diggs:dataType>string</diggs:dataType>
     <diggs:authority>ASTM D2487</diggs:authority>
-        <diggs:reference>https://www.astm.org/d2487-17.html</diggs:reference>
+    <diggs:reference>https://www.astm.org/d2487-17.html</diggs:reference>
     <diggs:occurrences>
         <diggs:Occurrence>
             <diggs:sourceElementXpath>//diggs:Lithology/diggs:classificationCode</diggs:sourceElementXpath>
