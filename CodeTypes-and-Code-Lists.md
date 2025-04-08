@@ -125,7 +125,7 @@ Most important among these are the measurement properties dictionaries that hold
 
 ## GUIDANCE FOR ENCODING CODETYPE PROPERTIES
 
-Previous guidance on the use of DIGGS dictionaries with codeType properties was to have the codeSpace represent the URL of the dictionary file, and the value hold either the gml:id or the gml:name the appropriate diggs:Definition. For example, a Unified Soil classification (ASTM D2487) silty sand, the classificationCode codeType property would have been encoded either as:
+Previous guidance on the use of DIGGS dictionaries with codeType properties was to have the codeSpace represent the URL of the dictionary file, and the value hold either the gml:id or the gml:name of the appropriate diggs:Definition. For example, the classificationCode codeType property with a value of silty sand (as defined in the Unified Soil Classification System) would have been encoded either as:
 
 ```xml
 <classificationCode codeSpace="https://diggsml.org/def/codes/DIGGS/0.1/astmD2487.xml">SM</classificationCode>
@@ -135,7 +135,6 @@ or
 ```xml
 <classificationCode codeSpace="https://diggsml.org/def/codes/DIGGS/0.1/astmD2487.xml">Silty sand</classificationCode>
 ```
-
 
 This encoding allows receiving and validating applications to retrieve the codeType property's definition unambiguously (assuming thre are no duplicate gml:name values in the dictionary). However, there are several downsides to this encoding, in particular:
 - A dictionary lookup is always needed to obtain or verify the property's value (gml:name).
