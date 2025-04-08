@@ -125,18 +125,24 @@ Most important among these are the measurement properties dictionaries that hold
 
 ## GUIDANCE FOR ENCODING CODETYPE PROPERTIES
 
-Previous guidance on the use of DIGGS dictionaries with codeType properties was to have the codeSpace represent the URL of the dictionary file, and the value hold the gml:id of the appropriate diggs:Definition. For example, a Unified Soil classification (ASTM D2487) silty sand, the classificationCode codeType property would have been encoded as follows:
+Previous guidance on the use of DIGGS dictionaries with codeType properties was to have the codeSpace represent the URL of the dictionary file, and the value hold either the gml:id or the gml:name the appropriate diggs:Definition. For example, a Unified Soil classification (ASTM D2487) silty sand, the classificationCode codeType property would have been encoded either as:
 
 ```xml
 <classificationCode codeSpace="https://diggsml.org/def/codes/DIGGS/0.1/astmD2487.xml">SM</classificationCode>
 ```
+or
 
-This encoding allows receiving and validating applications to retrieve the codeType property's definition unambiguously. However, there are several downsides to this encoding, in particular:
-- A dictionary lookup is always needed to obtain the property's value (eg. Silty sand).
-- Only one code value (gml:name) can be assigned to a definition in a dictionary for the code value lookup to be unambiguous.
-- Synonymous code values for the codeType cannot be transferred without creation of a custom dictionary (and the required lookup).
+```xml
+<classificationCode codeSpace="https://diggsml.org/def/codes/DIGGS/0.1/astmD2487.xml">Silty sand</classificationCode>
+```
 
-Because of these limitations, the DIGGS Team is issuing new guidance for encoding codeType properties in DIGGS instances.
+
+This encoding allows receiving and validating applications to retrieve the codeType property's definition unambiguously (assuming thre are no duplicate gml:name values in the dictionary). However, there are several downsides to this encoding, in particular:
+- A dictionary lookup is always needed to obtain or verify the property's value (gml:name).
+- Only one code value (gml:name) can be assigned to a definition in a dictionary for the code value lookup from a gml:id can be unambiguous.
+- Synonymous code values for the codeType cannot be transferred without creation of a custom dictionary.
+
+Because of these limitations, we provide the following guidance for encoding codeType properties in DIGGS instances:
 
 > **⚠️ IMPORTANT**
 > 
@@ -148,10 +154,10 @@ Because of these limitations, the DIGGS Team is issuing new guidance for encodin
 > 3. The id of the code definition (gml:id)
 > 
 > The value of the codeType property shall be:
-> - Any of the gml:name values from the dictionary definition represented by the codeSpace value, or
-> - Any specialized term that is defined by the diggs:Definition object represented by the codeSpace value
+> - Any of the gml:name values from the dictionary definition defined by the codeSpace value, or
+> - Any specialized term that is synonymous with the gml:name of the diggs:Definition object represented by the codeSpace value
 > 
-> **Note:** Moving forward, code list validators will throw an error if the URL does not contain the # (fragment identifier) followed by the id of a valid Definition object. If a specialized term is used for the codeType value, it is incumbent on the user to ensure that the value is properly defined by the referenced dictionary definition.
+> **Note:** Code list validators will no longer be required to check the codeType value, and will throw an error if the codeSpace URL is not equivalent to the gml:identifier of a valid diggs:Definition object. If a specialized term is used for the codeType value, it is incumbent on the user to ensure that the value is properly defined by the referenced dictionary definition.
 
 ## Example Encodings Using the New Guidance
 
