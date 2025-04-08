@@ -171,7 +171,7 @@ Because of these limitations, we provide the following guidance for encoding cod
 ### Using Localized Terms in codeType Properties
 
 **ABC Drilling Example**  
-From the example discussed earlier, ABC Drilling can transmit their localized value "Roughneck" for the rolePerformed value while still maintaining interoperability by mapping "Roughneck" to the DIGGS Standard definition for the propertyCode with gml:id "helper" as follows:
+From the example discussed earlier, ABC Drilling can transmit their localized value "Roughneck" for the rolePerformed value while still maintaining interoperability by mapping "Roughneck" to the DIGGS Standard Dictionary definition with gml:id "helper" as follows:
 ```xml
 <rolePerformed codeSpace="https://diggsml.org/def/codes/DIGGS/0.1/roles.xml#helper">Roughneck</rolePerformed>
 ```
@@ -187,6 +187,7 @@ Imagine you're working on a dam monitoring project with international partners. 
 ```
 
 whereas your German colleagues would encode the role this way:
+
 ```xml
 <rolePerformed codeSpace="https://diggsml.org/def/codes/DIGGS/0.1/roles.xml#operator">Bohrarbeiter</rolePerformed>
 ```
