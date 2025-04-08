@@ -151,11 +151,11 @@ Because of these limitations, we provide the following guidance for encoding cod
 > 1. The URL to the dictionary file
 > 2. A fragment identifier (#)
 > 3. The id of the code definition (gml:id)
-> 
+>
 > The value of the codeType property shall be:
 > - Any of the gml:name values from the diggs:DEfinition object referenced by the codeSpace value, or
 > - Any specialized term that is synonymous with the gml:name of the diggs:Definition object referenced by the codeSpace value
-> 
+
 > 💡 **Note:** Code list validators will no longer be required to check the codeType value, and will throw an error if the codeSpace URL is not equivalent to the gml:identifier of a valid diggs:Definition object. If a specialized term is used for the codeType value, it is incumbent on the user to ensure that the value is properly defined by the referenced dictionary definition.
 
 ## Example Encodings Using the New Guidance
