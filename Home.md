@@ -13,7 +13,7 @@
 
 ## New to DIGGS?
 Check out the Getting Started section in the Table of Contents --&gt;
-## Are you a developer ordata manager?
+## Are you a developer or data manager?
 Check out the sections under For Developers in the Table of Contents --&gt;
 
 [Developing with DIGGS: A Starter Guide (PDF file)](https://diggsml.org/docs/DIGGSOverview.pdf)
