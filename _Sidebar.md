@@ -15,6 +15,8 @@
 
 ## [Full Schema Documentation](Full-Schema-Documentation)
 - [Latest Development Build](https://diggsml.org/docs/latest) (unstable)
+- [Version 3.0.0 (full schema)](https://diggsml.org/docs/3.0.0)
+- [Version 3.0.0 (core schema)](https://diggsml.org/docs/3.0.0/core)
 - [Version 2.6](https://diggsml.org/docs/2.6)
 - [Version 2.5.a](https://diggsml.org/docs/2.5.a)
 
