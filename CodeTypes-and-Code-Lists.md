@@ -10,7 +10,7 @@ DIGGS codeType properties are XML string elements representing terms from contro
 
 Elements that use one of the following data types are DIGGS codeType properties. Click on a link below and then select an element of interest in the Used By section to view specific element documentation:
 
-1. **[gml:codeType](https://diggsml.org/docs/latest/gml3_2Profile_diggs_xsd_Complex_Type_gml_CodeType.html#CodeType)** - string element with optional codeSpace attribute
+1. **[gml:codeType](https://diggsml.org/docs/3.0.0/gml3_2Profile_diggs_xsd_Complex_Type_gml_CodeType.html#CodeType)** - string element with optional codeSpace attribute
 2. **[gml:CodeWithAuthorityType](https://diggsml.org/docs/latest/gml3_2Profile_diggs_xsd_Complex_Type_gml_CodeWithAuthorityType.html#CodeWithAuthorityType)** - restriction of gml:codeType with a mandatory codeSpace attribute
 3. **[diggs:DescriptorCodeType](https://diggsml.org/docs/latest/Kernel_xsd_Complex_Type_diggs_DescriptorCodeType.html#DescriptorCodeType)** - extension of gml:codeType, adding a howDetermined attribute
 4. **[diggs:SizeClassCodeType](https://diggsml.org/docs/latest/Kernel_xsd_Complex_Type_diggs_SizeClassCodeType.html#SizeClassCodeType)** - extension of gml:codeType, adding a sizeClass attribute
