@@ -10,7 +10,7 @@ Key aspects of DIGGS include:
    - Measurement-While-Drilling parameters
    - In-situ testing
    - Laboratory testing
-   - Construction Actuvues (grouting, driven pile installation)
+   - Construction Activities (grouting, driven pile installation)
 3. Leveraging of a wide array of open-source software tools for data transformation and display
 4. Leveraging of Geography Markup Language (GML) for standardized encoding of locations and geometries of features (eg. boreholes, samples)
 6. Platform and software independence
